@@ -1,13 +1,13 @@
-# Olá! Eu sou a Ana Clara Graciano
+# Bem Vindo! Eu sou a Ana Clara Graciano
 
-<div align="center">
+<div align="left">
   <img src="https://img.shields.io/badge/Foco-Front_End-%2341B883?style=for-the-badge&logo=vue.js&logoColor=white"/>
   <img src="https://img.shields.io/badge/Estudando-Desenvolvimento de Sistemas-%23F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
   <img src="https://img.shields.io/badge/Nível-Iniciante-blue?style=for-the-badge"/>
 </div>
 
-<div align="center">
-  <img src="./img/oxox.jpeg" width="100%" alt="Banner de boas-vindas"/>
+<div align="rigth">
+  <img src="./oxox.jpeg" width="200px" alt="Banner à direita"/>
 </div>
 
 <div style="display: inline_block"><br>
