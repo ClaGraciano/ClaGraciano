@@ -3,10 +3,9 @@ Olá! Eu sou a Ana Clara Graciano
 - Estudando Desenvolvimentos de Sistemas
 
 <div align="center">
-  <a href="https://github.com/ClaGraciano">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ClaGraciano&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ClaGraciano&layout=compact&langs_count=7&theme=tokyonight"/>
-  </a>
+  <img src="https://img.shields.io/badge/Foco-Front_End-%2341B883?style=for-the-badge&logo=vue.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Estudando-JavaScript-%23F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Nível-Iniciante-blue?style=for-the-badge"/>
 </div>
 
 <div style="display: inline_block"><br>
