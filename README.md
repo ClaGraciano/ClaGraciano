@@ -1,10 +1,8 @@
-Olá! Eu sou a Ana Clara Graciano
-- Atualmente trabalho com front-end
-- Estudando Desenvolvimentos de Sistemas
+# Olá! Eu sou a Ana Clara Graciano
 
 <div align="center">
   <img src="https://img.shields.io/badge/Foco-Front_End-%2341B883?style=for-the-badge&logo=vue.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Estudando-JavaScript-%23F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Estudando-Desenvolvimento de Sistemas-%23F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
   <img src="https://img.shields.io/badge/Nível-Iniciante-blue?style=for-the-badge"/>
 </div>
 
