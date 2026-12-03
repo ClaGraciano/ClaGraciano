@@ -33,3 +33,4 @@ Olá! Eu sou a Ana Clara Graciano
 <div align="center">
   <img src="https://raw.githubusercontent.com/ClaGraciano/ClaGraciano/output/github-contribution-grid-snake.svg" alt="Snake animation" />
 </div>
+
