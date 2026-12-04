@@ -3,14 +3,14 @@
 </div>
 
 <div align="left">
-  <img src="https://img.shields.io/badge/Foco-Front_End-%2341B883?style=for-the-badge&logo=vue.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Estudando-Desenvolvimento de Sistemas-%23F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/foco-front%20end-darkred?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Estudando-Desenvolvimento%20de%20sistemas-peru?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Nível-Iniciante-blue?style=for-the-badge"/>
 </div>
-
 <div align="rigth">
   <img src="./oxox.jpeg" width="200px" alt="Banner à direita"/>
 </div>
+
 
 <div style="display: inline_block"><br>
   <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
@@ -23,7 +23,7 @@
 
 <div>
   <a href="https://www.instagram.com/clarhgraci_/" target="_blank">
-    <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank">
+    <img src="https://img.shields.io/badge/instagram-indianred?style=for-the-badge&logo=instagram&logoColor=white" target="_blank">
   </a>
   <a href="mailto:clara.grliri@gmail.com">
     <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
