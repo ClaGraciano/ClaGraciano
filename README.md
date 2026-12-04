@@ -1,4 +1,6 @@
-# Bem Vindo! Eu sou a Ana Clara Graciano
+<div align="center">
+  <img src="./img.principal.jpeg" width="200px" alt="Banner Principal"/>
+</div>
 
 <div align="left">
   <img src="https://img.shields.io/badge/Foco-Front_End-%2341B883?style=for-the-badge&logo=vue.js&logoColor=white"/>
